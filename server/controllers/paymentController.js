@@ -47,7 +47,7 @@ export const verifyPayment = async (req, res) => {
       return res.json({ success: false, message: "Invalid payment signature" });
     }
 
-    // ✅ ONLY VERIFY — NO DB WRITE HERE
+   
     return res.json({ success: true });
 
   } catch (error) {
