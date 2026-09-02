@@ -19,7 +19,7 @@ const port= process.env.PORT || 4000;
 await connectDB()
 await connectCloudinary()
 
-const allowedOrigins=['http://localhost:5173']//multiple origins allowed
+const allowedOrigins=['http://localhost:5173','https://smartcart-teal.vercel.app/']//multiple origins allowed
 
 //middleware config
 
